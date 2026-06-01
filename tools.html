@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡¡¡AAH!!!</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Grid+Single:wght@100..900&family=Jura:wght@300..700&family=Sixtyfour&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="header">
+        <div class="headerContainer">
+            <h1>¡¡¡Tools!!!</h1>
+        </div>
+    </header>  
+    <main>
+        <section>
+        <div class="buttonContainer">
+            <button type="button" onclick="location.href='index.html'">Home</button>
+        </div>
+        </section>
+        <div class="mainContainer">
+        <section>
+            <h3>U(n) Generator</h3>
+            <p>
+            Given an integer <i>n</i>, this tool returns the <b>multiplicative group of integers modulo <i>n</i></b>.
+            It consists of the set of integers <i>k</i> in the range 1 &#8804 k &lt n that are <b>coprime</b> to <i>n</i>.
+            </p>
+            <section class="inputSection">
+                <div class="inputContainer">
+                    <input type="text" id="uInput" placeholder="n">
+                    <p id="uOutput">U(n) will show up here!</p>
+                </div>
+            </section>
+
+            <hr>
+
+            <h3>Euler's Totient Function</h3>
+            <p>
+            Given an integer <i>n</i>, this tool returns Euler's totient function, <i>φ(n)</i>. 
+            It counts the positive integers up to <i>n</i> that are coprime to <i>n</i>.
+            </p>
+            <section class="inputSection">
+                <div class="inputContainer">
+                    <input type="text" id="eulerInput" placeholder="n">
+                    <p id="eulerOutput">φ(n) will show up here!</p>
+                </div>
+            </section>
+        </section>    
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
